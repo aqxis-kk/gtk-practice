@@ -1,0 +1,38 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2025 Kawajiri Koki
+
+Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed.
+
+## Preamble
+
+The GNU General Public License is a free, copyleft license for software and other kinds of works. The licenses for most software and other practical works are designed to take away your freedom to share and change the works. By contrast, the GNU General Public License is intended to guarantee your freedom to share and change all versions of a program—to make sure it remains free software for all its users. We, the Free Software Foundation, use the GPL for most of our software.
+
+When we speak of free software, we are referring to freedom, not price. To protect your rights, we need to make restrictions that forbid you to deprive others of these rights or to ask for more permission than the license gives you.
+
+Therefore, you have the freedom to:
+
+- Share
+- Modify
+- Distribute
+
+For the full terms, you can read the full GPL-3.0 license here: https://www.gnu.org/licenses/gpl-3.0.txt
+
+## TERMS AND CONDITIONS
+
+### 1. Definitions
+  - **"This License"** refers to the GNU General Public License.
+  - **"The Program"** refers to the software or work licensed under this License.
+
+### 2. Grant of Copyright License
+  - The copyright holder grants you permission to use, copy, modify, and distribute the Program, provided you follow the terms of this License.
+
+### 3. Source Code
+  - The source code of the Program must be made available to users if you distribute the Program, along with the modified versions if applicable.
+
+### 4. Copyleft
+  - If you distribute modified versions of the Program, you must also distribute the source code and maintain the GPL license on those modifications.
+
+### 5. No Warranty
+  - The Program is provided "as-is," without any warranties of any kind, either express or implied.
