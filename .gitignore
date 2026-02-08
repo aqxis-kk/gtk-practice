@@ -13,23 +13,11 @@ build/
 
 # C
 *.o
-*.obj
 *.so
-*.exe
-*.out
 *.a
-*.d
-*.lo
-*.la
-
-# Makefile
-*.d
 *.dep
-*.dSYM/
-*.gcno
-*.gcda
 
 # Rust
-/target/
+**/rust/target/
 **/*.rs.bk
 Cargo.lock

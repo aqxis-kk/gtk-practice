@@ -1,0 +1,8 @@
+{
+  "files.associations": {
+    "gtk.h": "c"
+  },
+  "rust-analyzer.linkedProjects": [
+    "1-simple-window/rust/Cargo.toml"
+  ]
+}

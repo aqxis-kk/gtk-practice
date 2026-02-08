@@ -1,0 +1,7 @@
+---
+BasedOnStyle: GNU
+ColumnLimit: 79
+---
+Language: Cpp
+AlwaysBreakAfterReturnType: TopLevel
+IndentPPDirectives: AfterHash
